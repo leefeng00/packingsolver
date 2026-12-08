@@ -454,7 +454,7 @@ void InstanceBuilder::set_item_type_length(
 
 void InstanceBuilder::set_item_type_weight(
         ItemTypeId item_type_id,
-#include "packingsolver/onedimensional/instance_builder.hpp"Weight weight)
+Weight weight)
 {
     if (item_type_id < 0 || item_type_id >= instance_.item_types_.size()) {
         throw std::invalid_argument(
